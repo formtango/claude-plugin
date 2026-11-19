@@ -1,0 +1,13 @@
+{
+  "name": "formtango",
+  "owner": {
+    "name": "FormTango"
+  },
+  "plugins": [
+    {
+      "name": "formtango",
+      "source": "./",
+      "description": "Add working forms to any website with FormTango: create a form endpoint, wire up the HTML, and read submissions."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "formtango": { "type": "http", "url": "https://formtango.com/mcp" }
+  }
+}
